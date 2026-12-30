@@ -1,0 +1,85 @@
+{
+  "categories": ["Featured", "Pastel", "Clean", "Golden", "Mono", "Bloom"],
+  "filters": [
+    {
+      "id": "cool_mono_01",
+      "name": "Cool Mono",
+      "category": "Mono",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/01_cool_mono.jpg",
+      "labelColor": "#455A64",
+      "brightness": 0.0,
+      "contrast": 1.2,
+      "saturation": 0.0
+    },
+    {
+      "id": "blue_pastel_02",
+      "name": "Blue Pastel",
+      "category": "Pastel",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/02_blue_pastel.jpg",
+      "labelColor": "#2C6E91",
+      "brightness": 0.05,
+      "contrast": 0.95,
+      "saturation": 0.9
+    },
+    {
+      "id": "warm_pastel_03",
+      "name": "Warm Pastel",
+      "category": "Pastel",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/03_warm_pastel.jpg",
+      "labelColor": "#B87333",
+      "brightness": 0.06,
+      "contrast": 0.95,
+      "saturation": 0.95
+    },
+    {
+      "id": "cool_clean_04",
+      "name": "Cool Clean",
+      "category": "Featured",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/04_cool_clean.jpg",
+      "labelColor": "#1E88A8",
+      "brightness": 0.04,
+      "contrast": 1.15,
+      "saturation": 1.05
+    },
+    {
+      "id": "green_pastel_05",
+      "name": "Green Pastel",
+      "category": "Pastel",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/05_green_pastel.jpg",
+      "labelColor": "#4E8B61",
+      "brightness": 0.05,
+      "contrast": 0.98,
+      "saturation": 0.92
+    },
+    {
+      "id": "neutral_bloom_06",
+      "name": "Neutral Bloom",
+      "category": "Bloom",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/06_neutral_bloom.jpg",
+      "labelColor": "#8D6E63",
+      "brightness": 0.08,
+      "contrast": 1.08,
+      "saturation": 1.1
+    },
+    {
+      "id": "pink_clean_08",
+      "name": "Pink Clean",
+      "category": "Featured",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/08_pink_clean.jpg",
+      "labelColor": "#AD5D7E",
+      "brightness": 0.05,
+      "contrast": 1.12,
+      "saturation": 1.08
+    },
+    {
+      "id": "golden_clean_09",
+      "name": "Golden Clean",
+      "category": "Golden",
+      "thumbnailUrl": "https://raw.githubusercontent.com/yogeshpawar2222r-sys/PixCut-Assets/main/09_golden_clean.jpg",
+      "labelColor": "#C4972C",
+      "brightness": 0.06,
+      "contrast": 1.18,
+      "saturation": 1.2
+    }
+  ]
+}
